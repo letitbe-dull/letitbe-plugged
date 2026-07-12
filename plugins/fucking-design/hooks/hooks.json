@@ -1,0 +1,18 @@
+{
+  "//": "PreToolUse gate that hard-enforces the fucking-design skill's checkpoint sequence. See skills/fucking-design/SKILL.md 'Hard enforcement' and skills/fucking-design/scripts/checkpoint_gate.py.",
+  "//matcher": "WebSearch begins each research step (1-3); Write covers the build/finalise steps (5-7). The gate lets the checkpoint-log.md write through (no deadlock) AND allows everything when no log exists, so it never freezes Write/WebSearch in unrelated projects. Enforcement only bites once the skill's Step 0 has created checkpoint-log.md.",
+  "//interpreter": "python3 first (macOS/Linux), falling back to python (Windows). Safe because the gate signals a block as JSON on stdout with exit 0 — never exit 2 — so a real block cannot be mistaken for a missing interpreter and trigger the fallback.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "WebSearch|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/fucking-design/scripts/checkpoint_gate.py\" || python \"${CLAUDE_PLUGIN_ROOT}/skills/fucking-design/scripts/checkpoint_gate.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

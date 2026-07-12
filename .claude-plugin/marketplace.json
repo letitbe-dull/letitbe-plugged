@@ -1,0 +1,14 @@
+{
+  "name": "letitbe-plugged",
+  "description": "Small, opinionated plugins that lessen how often I swear at Claude.",
+  "owner": {
+    "name": "letitbe-dull"
+  },
+  "plugins": [
+    {
+      "name": "fucking-design",
+      "source": "./plugins/fucking-design",
+      "description": "When you need Claude to just fucking design. For building new UI or reshaping existing."
+    }
+  ]
+}
