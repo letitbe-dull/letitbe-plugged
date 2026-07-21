@@ -143,6 +143,7 @@ overuse in generated design):
 - Lora, Crimson Pro/Text, Libre Baskerville, Cormorant (the "tasteful serif" shelf)
 - IBM Plex family as a vibe (fine when the product genuinely warrants technical register)
 - JetBrains Mono / Fira Code outside actual code display
+- Bricolage Grotesque
 - Courier New / 'typewriter' faces as retro decoration
 - **The specific default-pairing shelf**: Space Grotesk + Instrument Serif + Geist as a combo,
   or any pairing that drops a single italicised serif word into an otherwise all-sans page as
