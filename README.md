@@ -20,7 +20,7 @@
 
 Add the marketplace once, then install whatever you want from it.
 
-```
+```text
 /plugin marketplace add letitbe-dull/letitbe-plugged
 /plugin install fucking-design@letitbe-plugged
 ```
@@ -33,7 +33,7 @@ Add the marketplace once, then install whatever you want from it.
 
 ## Repository Layout
 
-```
+```text
 .claude-plugin/marketplace.json   marketplace manifest (lists every plugin)
 plugins/<name>/                   one directory per plugin
   .claude-plugin/plugin.json      plugin manifest

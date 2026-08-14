@@ -77,6 +77,19 @@ only when the word is the product's literal domain vocabulary (per the provenanc
 - For a deeper pass on writing-level tells (not just design), hand off to the `good-voice`
   skill rather than duplicating its list here.
 
+## Kill list: page structure
+
+- **The seven-section waterfall**: Hero → Features → Testimonials → Pricing → FAQ → CTA →
+  Footer, each section padded identically (`py-20`/`py-24`) — the default full-page shape
+  nearly every AI page-builder produces when not otherwise directed
+- **Badge → H1 → H2(subtitle) → CTA-pair** as the exact, unvaried hero skeleton
+- Three-column grid used for *everything* — features, pricing, testimonials — not just one
+  of them; equal-width (`1fr 1fr 1fr`) with zero asymmetrical breaks anywhere on the page
+- A glassmorphism navbar that starts fully transparent and blurs to frosted on scroll,
+  applied because it's the default, not because the brand calls for it
+- Missing `text-wrap: balance` on headings (they're left to break wherever the browser
+  happens to wrap them) — a legitimate absence-tell alongside the motion/hover absences above
+
 ## Kill list: decorative devices
 
 - Catalogue/spec numbers: "N°01", "01 / 03", "OWN-01", "ref. 88214-A", fake form numbers
@@ -100,6 +113,13 @@ only when the word is the product's literal domain vocabulary (per the provenanc
 - Emoji used as sidebar/nav icons in place of a real icon set
 - All-caps section labels/headings as a blanket formatting habit, not a deliberate choice
 - Identically-sized feature cards, each with an icon centred on top, three or four across
+- **Terminal-window mockup**: dark rounded rectangle with three coloured traffic-light dots
+  (red/yellow/green), used purely as decoration on non-terminal, non-dev-tool content
+- Logo cloud of grayscale "trusted by" client marks with no real client relationship behind it
+- Stat-tile row of unsourced round numbers ("10M+ users", "99.9% uptime") used as instant
+  credibility rather than a reported figure
+- `hover:scale-105` as the reflexive hover treatment on every card/button, with no `:active`
+  state defined at all — the scale-up is the tell as much as the missing press feedback
 
 ## Kill list: icon libraries
 
@@ -166,6 +186,9 @@ overuse in generated design):
 - Paper/parchment tints + oxblood/rust stamp red (faux-document shelf)
 - Any palette described by genre ("editorial", "premium", "retro") rather than derived from
   the domain
+- **Neobrutalist reflex**: electric yellow on black/white as the automatic "anti-slop"
+  alternative once indigo is banned — becoming its own recognisable shelf, not a genuine
+  escape from genericness
 
 ### Claude-specific tells
 
@@ -217,22 +240,30 @@ into each skill's `references/` folder when it changes, rather than pointing bac
 
 ## Sources
 
+**Note on source concentration**: a 2026 research pass pulling additions into this edition
+found the bulk of quantitative claims (percentages like "34% of AI sites use blue-600") trace
+to a single vendor's self-published, non-peer-reviewed study (sailop.com), which sells tooling
+that detects the very patterns it counts. Treat those percentages as one vendor's directional
+signal, not established fact — the underlying pattern (e.g. "blue/indigo is overused") is
+corroborated elsewhere and stays in this list; the specific numbers should not be repeated to
+users as measured fact.
+
 - AI Design Slop: 16 Patterns That Out Your App as Vibe-Coded (measured study of 1,590 Show HN
   landing pages, scored by deterministic DOM/CSS check) —
-  https://www.developersdigest.tech/blog/ai-design-slop-and-how-to-spot-it
+  <https://www.developersdigest.tech/blog/ai-design-slop-and-how-to-spot-it>
 - AI Slop Web Design: Complete Guide to Spotting and Fixing Generic Websites —
-  https://www.925studios.co/blog/ai-slop-web-design-guide
-- AI design slop: the tells — https://solodesign.cc/blog/ai-design-slop-the-tells/
+  <https://www.925studios.co/blog/ai-slop-web-design-guide>
+- AI design slop: the tells — <https://solodesign.cc/blog/ai-design-slop-the-tells/>
 - Why Your AI Keeps Building the Same Purple Gradient Website (Tailwind indigo-500 origin) —
-  https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+  <https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website>
 - awesome-claude-design (aesthetic families, cream/terracotta/serif documentation) —
-  https://github.com/rohitg00/awesome-claude-design
-- Claude Brand Color Palette — https://mobbin.com/colors/brand/claude
+  <https://github.com/rohitg00/awesome-claude-design>
+- Claude Brand Color Palette — <https://mobbin.com/colors/brand/claude>
 - Prompting for frontend aesthetics (Claude Cookbook) —
-  https://platform.claude.com/cookbook/coding-prompting-for-frontend-aesthetics
+  <https://platform.claude.com/cookbook/coding-prompting-for-frontend-aesthetics>
 - Why AI Design Looks Generic (and How to Fix It) —
-  https://superdesign.dev/blog/why-ai-design-looks-generic
-- Signs of AI slop in writing — https://www.paralect.com/blog/signs-of-ai-slop-in-writing
-- AI writing tells + word blacklist — https://www.oliviacal.com/post/ai-writing-tells
+  <https://superdesign.dev/blog/why-ai-design-looks-generic>
+- Signs of AI slop in writing — <https://www.paralect.com/blog/signs-of-ai-slop-in-writing>
+- AI writing tells + word blacklist — <https://www.oliviacal.com/post/ai-writing-tells>
 - Observed failure case: artifact 559e2534 (card-grid palettes → Courier/stamp/tape-deck/dial
   rotation)

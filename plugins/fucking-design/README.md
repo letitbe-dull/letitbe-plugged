@@ -26,14 +26,13 @@ I asked Claude's frontend-design skill for punk-rock energy.
 
 <img src="assets/claude-style-2.png" width="40%">
 
-
 <br>I won't subject you to what I said next, but, well, you know.
 
 ![](assets/claude-style-3.webp)
 
 Somewhere out there Claude has a secret Pinterest board full of beige sacks and terracotta feature walls from the 90s. Doesn't matter how good the brief is: three cards, one gradient, Fraunces and Inter, done, ship it. Ask it for a punk zine and you'll get a wellness startup wearing a leather jacket.
 
-So this skill makes Claude actually earn its opinions. It has to go research your actual brief, ask what the thing should feel like, come back with three directions that are actually different from each other, and show proof for every single choice. Cream backgrounds have to fight for their spot now, same as everything else. 
+So this skill makes Claude actually earn its opinions. It has to go research your actual brief, ask what the thing should feel like, come back with three directions that are actually different from each other, and show proof for every single choice. Cream backgrounds have to fight for their spot now, same as everything else.
 
 ## Creativity is human
 
@@ -51,9 +50,9 @@ I burned an amount of tokens on this that I'd rather not have in writing. But it
 - **Enforced, not just asked nicely** - a bundled `PreToolUse` hook blocks the next step until the last checkpoint reads `PASS`. Nothing for you to configure. It finds its own path via `${CLAUDE_PLUGIN_ROOT}` on install.
 
 ## The Comparison
+
 Two Claude Code instances got the exact same prompt:
 > Design a homepage for Widow's Peak, a hot sauce brand run by two sisters out of a shed in Waikato. Five sauces, named after things that have tried to kill them (motorbike crashes, a bad ex, a rogue bull). Not cutesy artisanal - this is loud, a bit unhinged, self-aware. Audience: people who buy hot sauce as a dare or a gift, browsing on their phone half-cut on a Friday night. Job to be done: pick a sauce, understand the heat level, buy it, maybe laugh. No corporate reassurance copy. No stock photos of tomatoes.
-
 
 |FRONTEND-DESIGN||FUCKING-DESIGN: A| B | C |
 |---|---|---|---|---|
@@ -64,7 +63,7 @@ It's not that frontend-design does a bad job. It does the same job, every time, 
 
 ## Quick Start
 
-```
+```text
 /plugin marketplace add letitbe-dull/letitbe-plugged
 /plugin install fucking-design@letitbe-plugged
 ```
